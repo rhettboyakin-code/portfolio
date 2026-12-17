@@ -521,3 +521,22 @@ img { max-width: 100%; display: block; height: auto; }
 @media (max-width: 760px) {
   .stills-series { grid-template-columns: 1fr; gap: 1.2rem; }
 }
+
+/* NIYA redesigned site: own piece below the ad series */
+.niya-site { margin-top: clamp(5rem, 10vw, 8rem); }
+.niya-site-title {
+  font-family: "Figtree", system-ui, sans-serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 1rem 0 0.6rem;
+}
+.niya-site .lede { margin-bottom: 1.2rem; }
+.niya-site-shots { margin-top: 2.4rem; }
+.niya-site-shots a { display: block; }
+.niya-site-shots img { display: block; width: 100%; height: auto; }
+.niya-site-mobile { width: 20rem; max-width: 100%; margin: clamp(2.5rem, 5vw, 4rem) auto 0; }
+@media (max-width: 760px) {
+  .niya-site-mobile { width: 70%; }
+}
